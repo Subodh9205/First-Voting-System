@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting System using function</title>
+</head>
+<body>
+    <button onclick="votingFunction();">
+        check age
+    </button>
+
+    <script>
+        
+        function votingFunction(){
+            const age = prompt('Enter Your Age');
+            if (age>=18){
+                alert('You are eligible to cast vote');
+            }
+            else{
+                alert('You are not eligible to cast vote');
+            }
+        }
+
+    </script>
+
+</body>
+</html>
